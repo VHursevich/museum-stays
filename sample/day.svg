@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="588" viewBox="0 0 900 588">
+<rect width="100%" height="100%" fill="#fffdf8"/>
+<g fill="#282626" font-family="sans-serif" font-size="15">
+<text x="20" y="30" font-size="18">Estimated gallery occupancy · minutes from opening</text>
+<text x="805" y="60">Peak</text>
+<path d="M160.0 65V548" stroke="#dedbd6"/>
+<text x="160.0" y="57" text-anchor="middle">2.0</text>
+<path d="M261.7 65V548" stroke="#dedbd6"/>
+<text x="261.7" y="57" text-anchor="middle">32.5</text>
+<path d="M363.3 65V548" stroke="#dedbd6"/>
+<text x="363.3" y="57" text-anchor="middle">63.0</text>
+<path d="M465.0 65V548" stroke="#dedbd6"/>
+<text x="465.0" y="57" text-anchor="middle">93.5</text>
+<path d="M566.7 65V548" stroke="#dedbd6"/>
+<text x="566.7" y="57" text-anchor="middle">124.0</text>
+<path d="M668.3 65V548" stroke="#dedbd6"/>
+<text x="668.3" y="57" text-anchor="middle">154.5</text>
+<path d="M770.0 65V548" stroke="#dedbd6"/>
+<text x="770.0" y="57" text-anchor="middle">185.0</text>
+<text x="20" y="114">Ceramics</text><text x="815" y="114">5</text>
+<line x1="160" y1="130" x2="770" y2="130" stroke="#777"/>
+<rect fill="#386879" x="216.67" y="123.78" width="23.33" height="6.22"><title>Ceramics · 19–26 min · 1 people</title></rect>
+<rect fill="#386879" x="240.00" y="123.78" width="6.67" height="6.22"><title>Ceramics · 26–28 min · 1 people</title></rect>
+<rect fill="#386879" x="246.67" y="117.56" width="6.67" height="12.44"><title>Ceramics · 28–30 min · 2 people</title></rect>
+<rect fill="#386879" x="253.33" y="111.33" width="13.33" height="18.67"><title>Ceramics · 30–34 min · 3 people</title></rect>
+<rect fill="#386879" x="266.67" y="105.11" width="6.67" height="24.89"><title>Ceramics · 34–36 min · 4 people</title></rect>
+<rect fill="#386879" x="273.33" y="111.33" width="3.33" height="18.67"><title>Ceramics · 36–37 min · 3 people</title></rect>
+<rect fill="#386879" x="276.67" y="105.11" width="10.00" height="24.89"><title>Ceramics · 37–40 min · 4 people</title></rect>
+<rect fill="#386879" x="286.67" y="98.89" width="3.33" height="31.11"><title>Ceramics · 40–41 min · 5 people</title></rect>
+<rect fill="#386879" x="290.00" y="105.11" width="6.67" height="24.89"><title>Ceramics · 41–43 min · 4 people</title></rect>
+<rect fill="#386879" x="296.67" y="98.89" width="3.33" height="31.11"><title>Ceramics · 43–44 min · 5 people</title></rect>
+<rect fill="#386879" x="300.00" y="105.11" width="13.33" height="24.89"><title>Ceramics · 44–48 min · 4 people</title></rect>
+<rect fill="#386879" x="313.33" y="111.33" width="3.33" height="18.67"><title>Ceramics · 48–49 min · 3 people</title></rect>
+<rect fill="#386879" x="316.67" y="117.56" width="3.33" height="12.44"><title>Ceramics · 49–50 min · 2 people</title></rect>
+<rect fill="#386879" x="320.00" y="111.33" width="3.33" height="18.67"><title>Ceramics · 50–51 min · 3 people</title></rect>
+<rect fill="#386879" x="323.33" y="105.11" width="3.33" height="24.89"><title>Ceramics · 51–52 min · 4 people</title></rect>
+<rect fill="#386879" x="326.67" y="111.33" width="6.67" height="18.67"><title>Ceramics · 52–54 min · 3 people</title></rect>
+<rect fill="#386879" x="333.33" y="117.56" width="33.33" height="12.44"><title>Ceramics · 54–64 min · 2 people</title></rect>
+<rect fill="#386879" x="366.67" y="123.78" width="6.67" height="6.22"><title>Ceramics · 64–66 min · 1 people</title></rect>
+<rect fill="#386879" x="386.67" y="123.78" width="10.00" height="6.22"><title>Ceramics · 70–73 min · 1 people</title></rect>
+<rect fill="#386879" x="396.67" y="117.56" width="20.00" height="12.44"><title>Ceramics · 73–79 min · 2 people</title></rect>
+<rect fill="#386879" x="416.67" y="111.33" width="20.00" height="18.67"><title>Ceramics · 79–85 min · 3 people</title></rect>
+<rect fill="#386879" x="436.67" y="117.56" width="10.00" height="12.44"><title>Ceramics · 85–88 min · 2 people</title></rect>
+<rect fill="#386879" x="446.67" y="123.78" width="6.67" height="6.22"><title>Ceramics · 88–90 min · 1 people</title></rect>
+<rect fill="#386879" x="486.67" y="123.78" width="3.33" height="6.22"><title>Ceramics · 100–101 min · 1 people</title></rect>
+<rect fill="#386879" x="490.00" y="117.56" width="3.33" height="12.44"><title>Ceramics · 101–102 min · 2 people</title></rect>
+<rect fill="#386879" x="493.33" y="111.33" width="26.67" height="18.67"><title>Ceramics · 102–110 min · 3 people</title></rect>
+<rect fill="#386879" x="520.00" y="117.56" width="3.33" height="12.44"><title>Ceramics · 110–111 min · 2 people</title></rect>
+<rect fill="#386879" x="523.33" y="117.56" width="23.33" height="12.44"><title>Ceramics · 111–118 min · 2 people</title></rect>
+<rect fill="#386879" x="546.67" y="123.78" width="6.67" height="6.22"><title>Ceramics · 118–120 min · 1 people</title></rect>
+<rect fill="#386879" x="553.33" y="123.78" width="26.67" height="6.22"><title>Ceramics · 120–128 min · 1 people</title></rect>
+<rect fill="#386879" x="580.00" y="117.56" width="6.67" height="12.44"><title>Ceramics · 128–130 min · 2 people</title></rect>
+<rect fill="#386879" x="586.67" y="111.33" width="6.67" height="18.67"><title>Ceramics · 130–132 min · 3 people</title></rect>
+<rect fill="#386879" x="593.33" y="105.11" width="10.00" height="24.89"><title>Ceramics · 132–135 min · 4 people</title></rect>
+<rect fill="#386879" x="603.33" y="98.89" width="6.67" height="31.11"><title>Ceramics · 135–137 min · 5 people</title></rect>
+<rect fill="#386879" x="610.00" y="105.11" width="3.33" height="24.89"><title>Ceramics · 137–138 min · 4 people</title></rect>
+<rect fill="#386879" x="613.33" y="111.33" width="13.33" height="18.67"><title>Ceramics · 138–142 min · 3 people</title></rect>
+<rect fill="#386879" x="626.67" y="111.33" width="6.67" height="18.67"><title>Ceramics · 142–144 min · 3 people</title></rect>
+<rect fill="#386879" x="633.33" y="105.11" width="13.33" height="24.89"><title>Ceramics · 144–148 min · 4 people</title></rect>
+<rect fill="#386879" x="646.67" y="111.33" width="3.33" height="18.67"><title>Ceramics · 148–149 min · 3 people</title></rect>
+<rect fill="#386879" x="650.00" y="111.33" width="23.33" height="18.67"><title>Ceramics · 149–156 min · 3 people</title></rect>
+<rect fill="#386879" x="673.33" y="117.56" width="16.67" height="12.44"><title>Ceramics · 156–161 min · 2 people</title></rect>
+<rect fill="#386879" x="690.00" y="123.78" width="10.00" height="6.22"><title>Ceramics · 161–164 min · 1 people</title></rect>
+<text x="20" y="192">Exit</text><text x="815" y="192">0</text>
+<line x1="160" y1="208" x2="770" y2="208" stroke="#777"/>
+<text x="20" y="270">Lobby</text><text x="815" y="270">7</text>
+<line x1="160" y1="286" x2="770" y2="286" stroke="#777"/>
+<rect fill="#386879" x="160.00" y="279.78" width="6.67" height="6.22"><title>Lobby · 2–4 min · 1 people</title></rect>
+<rect fill="#386879" x="166.67" y="273.56" width="3.33" height="12.44"><title>Lobby · 4–5 min · 2 people</title></rect>
+<rect fill="#386879" x="170.00" y="254.89" width="3.33" height="31.11"><title>Lobby · 5–6 min · 5 people</title></rect>
+<rect fill="#386879" x="173.33" y="261.11" width="3.33" height="24.89"><title>Lobby · 6–7 min · 4 people</title></rect>
+<rect fill="#386879" x="176.67" y="248.67" width="6.67" height="37.33"><title>Lobby · 7–9 min · 6 people</title></rect>
+<rect fill="#386879" x="183.33" y="261.11" width="3.33" height="24.89"><title>Lobby · 9–10 min · 4 people</title></rect>
+<rect fill="#386879" x="186.67" y="267.33" width="3.33" height="18.67"><title>Lobby · 10–11 min · 3 people</title></rect>
+<rect fill="#386879" x="190.00" y="279.78" width="3.33" height="6.22"><title>Lobby · 11–12 min · 1 people</title></rect>
+<rect fill="#386879" x="233.33" y="279.78" width="3.33" height="6.22"><title>Lobby · 24–25 min · 1 people</title></rect>
+<rect fill="#386879" x="236.67" y="267.33" width="3.33" height="18.67"><title>Lobby · 25–26 min · 3 people</title></rect>
+<rect fill="#386879" x="240.00" y="261.11" width="3.33" height="24.89"><title>Lobby · 26–27 min · 4 people</title></rect>
+<rect fill="#386879" x="243.33" y="248.67" width="3.33" height="37.33"><title>Lobby · 27–28 min · 6 people</title></rect>
+<rect fill="#386879" x="246.67" y="254.89" width="6.67" height="31.11"><title>Lobby · 28–30 min · 5 people</title></rect>
+<rect fill="#386879" x="253.33" y="261.11" width="3.33" height="24.89"><title>Lobby · 30–31 min · 4 people</title></rect>
+<rect fill="#386879" x="256.67" y="267.33" width="3.33" height="18.67"><title>Lobby · 31–32 min · 3 people</title></rect>
+<rect fill="#386879" x="260.00" y="273.56" width="3.33" height="12.44"><title>Lobby · 32–33 min · 2 people</title></rect>
+<rect fill="#386879" x="263.33" y="267.33" width="3.33" height="18.67"><title>Lobby · 33–34 min · 3 people</title></rect>
+<rect fill="#386879" x="266.67" y="267.33" width="3.33" height="18.67"><title>Lobby · 34–35 min · 3 people</title></rect>
+<rect fill="#386879" x="270.00" y="261.11" width="6.67" height="24.89"><title>Lobby · 35–37 min · 4 people</title></rect>
+<rect fill="#386879" x="276.67" y="267.33" width="3.33" height="18.67"><title>Lobby · 37–38 min · 3 people</title></rect>
+<rect fill="#386879" x="280.00" y="279.78" width="10.00" height="6.22"><title>Lobby · 38–41 min · 1 people</title></rect>
+<rect fill="#386879" x="336.67" y="279.78" width="10.00" height="6.22"><title>Lobby · 55–58 min · 1 people</title></rect>
+<rect fill="#386879" x="346.67" y="273.56" width="3.33" height="12.44"><title>Lobby · 58–59 min · 2 people</title></rect>
+<rect fill="#386879" x="350.00" y="267.33" width="6.67" height="18.67"><title>Lobby · 59–61 min · 3 people</title></rect>
+<rect fill="#386879" x="356.67" y="267.33" width="3.33" height="18.67"><title>Lobby · 61–62 min · 3 people</title></rect>
+<rect fill="#386879" x="360.00" y="261.11" width="3.33" height="24.89"><title>Lobby · 62–63 min · 4 people</title></rect>
+<rect fill="#386879" x="363.33" y="261.11" width="10.00" height="24.89"><title>Lobby · 63–66 min · 4 people</title></rect>
+<rect fill="#386879" x="373.33" y="261.11" width="3.33" height="24.89"><title>Lobby · 66–67 min · 4 people</title></rect>
+<rect fill="#386879" x="376.67" y="273.56" width="3.33" height="12.44"><title>Lobby · 67–68 min · 2 people</title></rect>
+<rect fill="#386879" x="380.00" y="279.78" width="6.67" height="6.22"><title>Lobby · 68–70 min · 1 people</title></rect>
+<rect fill="#386879" x="456.67" y="279.78" width="3.33" height="6.22"><title>Lobby · 91–92 min · 1 people</title></rect>
+<rect fill="#386879" x="460.00" y="273.56" width="3.33" height="12.44"><title>Lobby · 92–93 min · 2 people</title></rect>
+<rect fill="#386879" x="463.33" y="267.33" width="3.33" height="18.67"><title>Lobby · 93–94 min · 3 people</title></rect>
+<rect fill="#386879" x="466.67" y="261.11" width="3.33" height="24.89"><title>Lobby · 94–95 min · 4 people</title></rect>
+<rect fill="#bc4726" x="470.00" y="242.44" width="3.33" height="43.56"><title>Lobby · 95–96 min · 7 people</title></rect>
+<rect fill="#386879" x="473.33" y="248.67" width="3.33" height="37.33"><title>Lobby · 96–97 min · 6 people</title></rect>
+<rect fill="#386879" x="476.67" y="254.89" width="3.33" height="31.11"><title>Lobby · 97–98 min · 5 people</title></rect>
+<rect fill="#386879" x="480.00" y="248.67" width="3.33" height="37.33"><title>Lobby · 98–99 min · 6 people</title></rect>
+<rect fill="#386879" x="483.33" y="261.11" width="3.33" height="24.89"><title>Lobby · 99–100 min · 4 people</title></rect>
+<rect fill="#386879" x="486.67" y="267.33" width="3.33" height="18.67"><title>Lobby · 100–101 min · 3 people</title></rect>
+<rect fill="#386879" x="490.00" y="267.33" width="3.33" height="18.67"><title>Lobby · 101–102 min · 3 people</title></rect>
+<rect fill="#386879" x="493.33" y="279.78" width="16.67" height="6.22"><title>Lobby · 102–107 min · 1 people</title></rect>
+<rect fill="#386879" x="560.00" y="279.78" width="6.67" height="6.22"><title>Lobby · 122–124 min · 1 people</title></rect>
+<rect fill="#386879" x="566.67" y="267.33" width="3.33" height="18.67"><title>Lobby · 124–125 min · 3 people</title></rect>
+<rect fill="#386879" x="570.00" y="254.89" width="6.67" height="31.11"><title>Lobby · 125–127 min · 5 people</title></rect>
+<rect fill="#386879" x="576.67" y="254.89" width="3.33" height="31.11"><title>Lobby · 127–128 min · 5 people</title></rect>
+<rect fill="#386879" x="580.00" y="248.67" width="3.33" height="37.33"><title>Lobby · 128–129 min · 6 people</title></rect>
+<rect fill="#386879" x="583.33" y="248.67" width="3.33" height="37.33"><title>Lobby · 129–130 min · 6 people</title></rect>
+<rect fill="#386879" x="586.67" y="248.67" width="3.33" height="37.33"><title>Lobby · 130–131 min · 6 people</title></rect>
+<rect fill="#386879" x="590.00" y="261.11" width="3.33" height="24.89"><title>Lobby · 131–132 min · 4 people</title></rect>
+<rect fill="#386879" x="593.33" y="273.56" width="10.00" height="12.44"><title>Lobby · 132–135 min · 2 people</title></rect>
+<text x="20" y="348">Prints</text><text x="815" y="348">5</text>
+<line x1="160" y1="364" x2="770" y2="364" stroke="#777"/>
+<rect fill="#386879" x="173.33" y="357.78" width="10.00" height="6.22"><title>Prints · 6–9 min · 1 people</title></rect>
+<rect fill="#386879" x="183.33" y="351.56" width="6.67" height="12.44"><title>Prints · 9–11 min · 2 people</title></rect>
+<rect fill="#386879" x="190.00" y="345.33" width="3.33" height="18.67"><title>Prints · 11–12 min · 3 people</title></rect>
+<rect fill="#386879" x="193.33" y="351.56" width="16.67" height="12.44"><title>Prints · 12–17 min · 2 people</title></rect>
+<rect fill="#386879" x="210.00" y="345.33" width="6.67" height="18.67"><title>Prints · 17–19 min · 3 people</title></rect>
+<rect fill="#386879" x="216.67" y="351.56" width="30.00" height="12.44"><title>Prints · 19–28 min · 2 people</title></rect>
+<rect fill="#386879" x="246.67" y="345.33" width="6.67" height="18.67"><title>Prints · 28–30 min · 3 people</title></rect>
+<rect fill="#386879" x="253.33" y="351.56" width="3.33" height="12.44"><title>Prints · 30–31 min · 2 people</title></rect>
+<rect fill="#386879" x="256.67" y="345.33" width="3.33" height="18.67"><title>Prints · 31–32 min · 3 people</title></rect>
+<rect fill="#386879" x="260.00" y="339.11" width="10.00" height="24.89"><title>Prints · 32–35 min · 4 people</title></rect>
+<rect fill="#386879" x="270.00" y="345.33" width="10.00" height="18.67"><title>Prints · 35–38 min · 3 people</title></rect>
+<rect fill="#386879" x="280.00" y="351.56" width="6.67" height="12.44"><title>Prints · 38–40 min · 2 people</title></rect>
+<rect fill="#386879" x="286.67" y="357.78" width="13.33" height="6.22"><title>Prints · 40–44 min · 1 people</title></rect>
+<rect fill="#386879" x="300.00" y="351.56" width="16.67" height="12.44"><title>Prints · 44–49 min · 2 people</title></rect>
+<rect fill="#386879" x="316.67" y="351.56" width="6.67" height="12.44"><title>Prints · 49–51 min · 2 people</title></rect>
+<rect fill="#386879" x="323.33" y="345.33" width="13.33" height="18.67"><title>Prints · 51–55 min · 3 people</title></rect>
+<rect fill="#386879" x="336.67" y="351.56" width="20.00" height="12.44"><title>Prints · 55–61 min · 2 people</title></rect>
+<rect fill="#386879" x="356.67" y="357.78" width="6.67" height="6.22"><title>Prints · 61–63 min · 1 people</title></rect>
+<rect fill="#386879" x="363.33" y="351.56" width="10.00" height="12.44"><title>Prints · 63–66 min · 2 people</title></rect>
+<rect fill="#386879" x="373.33" y="357.78" width="6.67" height="6.22"><title>Prints · 66–68 min · 1 people</title></rect>
+<rect fill="#386879" x="380.00" y="351.56" width="13.33" height="12.44"><title>Prints · 68–72 min · 2 people</title></rect>
+<rect fill="#386879" x="393.33" y="345.33" width="13.33" height="18.67"><title>Prints · 72–76 min · 3 people</title></rect>
+<rect fill="#386879" x="406.67" y="351.56" width="6.67" height="12.44"><title>Prints · 76–78 min · 2 people</title></rect>
+<rect fill="#386879" x="413.33" y="345.33" width="6.67" height="18.67"><title>Prints · 78–80 min · 3 people</title></rect>
+<rect fill="#386879" x="420.00" y="351.56" width="26.67" height="12.44"><title>Prints · 80–88 min · 2 people</title></rect>
+<rect fill="#386879" x="483.33" y="357.78" width="10.00" height="6.22"><title>Prints · 99–102 min · 1 people</title></rect>
+<rect fill="#386879" x="493.33" y="345.33" width="16.67" height="18.67"><title>Prints · 102–107 min · 3 people</title></rect>
+<rect fill="#386879" x="510.00" y="339.11" width="13.33" height="24.89"><title>Prints · 107–111 min · 4 people</title></rect>
+<rect fill="#386879" x="523.33" y="339.11" width="3.33" height="24.89"><title>Prints · 111–112 min · 4 people</title></rect>
+<rect fill="#386879" x="526.67" y="332.89" width="6.67" height="31.11"><title>Prints · 112–114 min · 5 people</title></rect>
+<rect fill="#386879" x="533.33" y="339.11" width="3.33" height="24.89"><title>Prints · 114–115 min · 4 people</title></rect>
+<rect fill="#386879" x="536.67" y="332.89" width="3.33" height="31.11"><title>Prints · 115–116 min · 5 people</title></rect>
+<rect fill="#386879" x="540.00" y="339.11" width="13.33" height="24.89"><title>Prints · 116–120 min · 4 people</title></rect>
+<rect fill="#386879" x="553.33" y="345.33" width="10.00" height="18.67"><title>Prints · 120–123 min · 3 people</title></rect>
+<rect fill="#386879" x="563.33" y="351.56" width="6.67" height="12.44"><title>Prints · 123–125 min · 2 people</title></rect>
+<rect fill="#386879" x="570.00" y="357.78" width="3.33" height="6.22"><title>Prints · 125–126 min · 1 people</title></rect>
+<rect fill="#386879" x="583.33" y="357.78" width="3.33" height="6.22"><title>Prints · 129–130 min · 1 people</title></rect>
+<rect fill="#386879" x="586.67" y="351.56" width="6.67" height="12.44"><title>Prints · 130–132 min · 2 people</title></rect>
+<rect fill="#386879" x="593.33" y="345.33" width="10.00" height="18.67"><title>Prints · 132–135 min · 3 people</title></rect>
+<rect fill="#386879" x="603.33" y="339.11" width="23.33" height="24.89"><title>Prints · 135–142 min · 4 people</title></rect>
+<rect fill="#386879" x="626.67" y="345.33" width="6.67" height="18.67"><title>Prints · 142–144 min · 3 people</title></rect>
+<rect fill="#386879" x="633.33" y="351.56" width="13.33" height="12.44"><title>Prints · 144–148 min · 2 people</title></rect>
+<rect fill="#386879" x="646.67" y="345.33" width="3.33" height="18.67"><title>Prints · 148–149 min · 3 people</title></rect>
+<rect fill="#386879" x="650.00" y="339.11" width="13.33" height="24.89"><title>Prints · 149–153 min · 4 people</title></rect>
+<rect fill="#386879" x="663.33" y="345.33" width="10.00" height="18.67"><title>Prints · 153–156 min · 3 people</title></rect>
+<rect fill="#386879" x="673.33" y="351.56" width="33.33" height="12.44"><title>Prints · 156–166 min · 2 people</title></rect>
+<rect fill="#386879" x="706.67" y="357.78" width="3.33" height="6.22"><title>Prints · 166–167 min · 1 people</title></rect>
+<text x="20" y="426">Sculpture</text><text x="815" y="426">7</text>
+<line x1="160" y1="442" x2="770" y2="442" stroke="#777"/>
+<rect fill="#386879" x="183.33" y="435.78" width="3.33" height="6.22"><title>Sculpture · 9–10 min · 1 people</title></rect>
+<rect fill="#386879" x="186.67" y="429.56" width="3.33" height="12.44"><title>Sculpture · 10–11 min · 2 people</title></rect>
+<rect fill="#386879" x="190.00" y="423.33" width="3.33" height="18.67"><title>Sculpture · 11–12 min · 3 people</title></rect>
+<rect fill="#386879" x="193.33" y="410.89" width="16.67" height="31.11"><title>Sculpture · 12–17 min · 5 people</title></rect>
+<rect fill="#386879" x="210.00" y="417.11" width="23.33" height="24.89"><title>Sculpture · 17–24 min · 4 people</title></rect>
+<rect fill="#386879" x="233.33" y="423.33" width="6.67" height="18.67"><title>Sculpture · 24–26 min · 3 people</title></rect>
+<rect fill="#386879" x="240.00" y="429.56" width="6.67" height="12.44"><title>Sculpture · 26–28 min · 2 people</title></rect>
+<rect fill="#386879" x="246.67" y="435.78" width="6.67" height="6.22"><title>Sculpture · 28–30 min · 1 people</title></rect>
+<rect fill="#386879" x="253.33" y="423.33" width="3.33" height="18.67"><title>Sculpture · 30–31 min · 3 people</title></rect>
+<rect fill="#386879" x="256.67" y="423.33" width="16.67" height="18.67"><title>Sculpture · 31–36 min · 3 people</title></rect>
+<rect fill="#386879" x="273.33" y="417.11" width="3.33" height="24.89"><title>Sculpture · 36–37 min · 4 people</title></rect>
+<rect fill="#386879" x="276.67" y="423.33" width="3.33" height="18.67"><title>Sculpture · 37–38 min · 3 people</title></rect>
+<rect fill="#386879" x="280.00" y="410.89" width="10.00" height="31.11"><title>Sculpture · 38–41 min · 5 people</title></rect>
+<rect fill="#386879" x="290.00" y="404.67" width="6.67" height="37.33"><title>Sculpture · 41–43 min · 6 people</title></rect>
+<rect fill="#386879" x="296.67" y="410.89" width="16.67" height="31.11"><title>Sculpture · 43–48 min · 5 people</title></rect>
+<rect fill="#386879" x="313.33" y="404.67" width="3.33" height="37.33"><title>Sculpture · 48–49 min · 6 people</title></rect>
+<rect fill="#bc4726" x="316.67" y="398.44" width="3.33" height="43.56"><title>Sculpture · 49–50 min · 7 people</title></rect>
+<rect fill="#386879" x="320.00" y="404.67" width="3.33" height="37.33"><title>Sculpture · 50–51 min · 6 people</title></rect>
+<rect fill="#386879" x="323.33" y="417.11" width="13.33" height="24.89"><title>Sculpture · 51–55 min · 4 people</title></rect>
+<rect fill="#386879" x="336.67" y="423.33" width="3.33" height="18.67"><title>Sculpture · 55–56 min · 3 people</title></rect>
+<rect fill="#386879" x="340.00" y="429.56" width="16.67" height="12.44"><title>Sculpture · 56–61 min · 2 people</title></rect>
+<rect fill="#386879" x="356.67" y="429.56" width="3.33" height="12.44"><title>Sculpture · 61–62 min · 2 people</title></rect>
+<rect fill="#386879" x="360.00" y="423.33" width="6.67" height="18.67"><title>Sculpture · 62–64 min · 3 people</title></rect>
+<rect fill="#386879" x="366.67" y="429.56" width="6.67" height="12.44"><title>Sculpture · 64–66 min · 2 people</title></rect>
+<rect fill="#386879" x="373.33" y="423.33" width="3.33" height="18.67"><title>Sculpture · 66–67 min · 3 people</title></rect>
+<rect fill="#386879" x="376.67" y="417.11" width="16.67" height="24.89"><title>Sculpture · 67–72 min · 4 people</title></rect>
+<rect fill="#386879" x="393.33" y="423.33" width="3.33" height="18.67"><title>Sculpture · 72–73 min · 3 people</title></rect>
+<rect fill="#386879" x="396.67" y="429.56" width="10.00" height="12.44"><title>Sculpture · 73–76 min · 2 people</title></rect>
+<rect fill="#386879" x="406.67" y="423.33" width="6.67" height="18.67"><title>Sculpture · 76–78 min · 3 people</title></rect>
+<rect fill="#386879" x="413.33" y="429.56" width="3.33" height="12.44"><title>Sculpture · 78–79 min · 2 people</title></rect>
+<rect fill="#386879" x="416.67" y="435.78" width="3.33" height="6.22"><title>Sculpture · 79–80 min · 1 people</title></rect>
+<rect fill="#386879" x="420.00" y="429.56" width="6.67" height="12.44"><title>Sculpture · 80–82 min · 2 people</title></rect>
+<rect fill="#386879" x="426.67" y="435.78" width="10.00" height="6.22"><title>Sculpture · 82–85 min · 1 people</title></rect>
+<rect fill="#386879" x="436.67" y="429.56" width="10.00" height="12.44"><title>Sculpture · 85–88 min · 2 people</title></rect>
+<rect fill="#386879" x="446.67" y="435.78" width="26.67" height="6.22"><title>Sculpture · 88–96 min · 1 people</title></rect>
+<rect fill="#386879" x="473.33" y="429.56" width="3.33" height="12.44"><title>Sculpture · 96–97 min · 2 people</title></rect>
+<rect fill="#386879" x="476.67" y="423.33" width="3.33" height="18.67"><title>Sculpture · 97–98 min · 3 people</title></rect>
+<rect fill="#386879" x="480.00" y="429.56" width="3.33" height="12.44"><title>Sculpture · 98–99 min · 2 people</title></rect>
+<rect fill="#386879" x="483.33" y="423.33" width="10.00" height="18.67"><title>Sculpture · 99–102 min · 3 people</title></rect>
+<rect fill="#386879" x="493.33" y="429.56" width="26.67" height="12.44"><title>Sculpture · 102–110 min · 2 people</title></rect>
+<rect fill="#386879" x="520.00" y="423.33" width="6.67" height="18.67"><title>Sculpture · 110–112 min · 3 people</title></rect>
+<rect fill="#386879" x="526.67" y="429.56" width="10.00" height="12.44"><title>Sculpture · 112–115 min · 2 people</title></rect>
+<rect fill="#386879" x="536.67" y="435.78" width="3.33" height="6.22"><title>Sculpture · 115–116 min · 1 people</title></rect>
+<rect fill="#386879" x="540.00" y="429.56" width="6.67" height="12.44"><title>Sculpture · 116–118 min · 2 people</title></rect>
+<rect fill="#386879" x="546.67" y="423.33" width="26.67" height="18.67"><title>Sculpture · 118–126 min · 3 people</title></rect>
+<rect fill="#386879" x="573.33" y="429.56" width="3.33" height="12.44"><title>Sculpture · 126–127 min · 2 people</title></rect>
+<rect fill="#386879" x="576.67" y="429.56" width="3.33" height="12.44"><title>Sculpture · 127–128 min · 2 people</title></rect>
+<rect fill="#386879" x="580.00" y="435.78" width="10.00" height="6.22"><title>Sculpture · 128–131 min · 1 people</title></rect>
+<rect fill="#386879" x="590.00" y="423.33" width="13.33" height="18.67"><title>Sculpture · 131–135 min · 3 people</title></rect>
+<rect fill="#386879" x="603.33" y="423.33" width="6.67" height="18.67"><title>Sculpture · 135–137 min · 3 people</title></rect>
+<rect fill="#386879" x="610.00" y="429.56" width="26.67" height="12.44"><title>Sculpture · 137–145 min · 2 people</title></rect>
+<rect fill="#386879" x="636.67" y="435.78" width="13.33" height="6.22"><title>Sculpture · 145–149 min · 1 people</title></rect>
+<text x="20" y="504">Shop</text><text x="815" y="504">9</text>
+<line x1="160" y1="520" x2="770" y2="520" stroke="#777"/>
+<rect fill="#386879" x="240.00" y="513.78" width="16.67" height="6.22"><title>Shop · 26–31 min · 1 people</title></rect>
+<rect fill="#386879" x="256.67" y="507.56" width="13.33" height="12.44"><title>Shop · 31–35 min · 2 people</title></rect>
+<rect fill="#386879" x="270.00" y="501.33" width="6.67" height="18.67"><title>Shop · 35–37 min · 3 people</title></rect>
+<rect fill="#386879" x="276.67" y="501.33" width="3.33" height="18.67"><title>Shop · 37–38 min · 3 people</title></rect>
+<rect fill="#386879" x="280.00" y="495.11" width="10.00" height="24.89"><title>Shop · 38–41 min · 4 people</title></rect>
+<rect fill="#386879" x="290.00" y="488.89" width="3.33" height="31.11"><title>Shop · 41–42 min · 5 people</title></rect>
+<rect fill="#386879" x="293.33" y="488.89" width="3.33" height="31.11"><title>Shop · 42–43 min · 5 people</title></rect>
+<rect fill="#386879" x="296.67" y="495.11" width="16.67" height="24.89"><title>Shop · 43–48 min · 4 people</title></rect>
+<rect fill="#386879" x="313.33" y="501.33" width="10.00" height="18.67"><title>Shop · 48–51 min · 3 people</title></rect>
+<rect fill="#386879" x="323.33" y="507.56" width="3.33" height="12.44"><title>Shop · 51–52 min · 2 people</title></rect>
+<rect fill="#386879" x="326.67" y="501.33" width="3.33" height="18.67"><title>Shop · 52–53 min · 3 people</title></rect>
+<rect fill="#386879" x="330.00" y="507.56" width="3.33" height="12.44"><title>Shop · 53–54 min · 2 people</title></rect>
+<rect fill="#386879" x="333.33" y="507.56" width="3.33" height="12.44"><title>Shop · 54–55 min · 2 people</title></rect>
+<rect fill="#386879" x="336.67" y="495.11" width="3.33" height="24.89"><title>Shop · 55–56 min · 4 people</title></rect>
+<rect fill="#386879" x="340.00" y="488.89" width="13.33" height="31.11"><title>Shop · 56–60 min · 5 people</title></rect>
+<rect fill="#386879" x="353.33" y="501.33" width="3.33" height="18.67"><title>Shop · 60–61 min · 3 people</title></rect>
+<rect fill="#386879" x="356.67" y="488.89" width="6.67" height="31.11"><title>Shop · 61–63 min · 5 people</title></rect>
+<rect fill="#386879" x="363.33" y="495.11" width="3.33" height="24.89"><title>Shop · 63–64 min · 4 people</title></rect>
+<rect fill="#386879" x="366.67" y="482.67" width="6.67" height="37.33"><title>Shop · 64–66 min · 6 people</title></rect>
+<rect fill="#bc4726" x="373.33" y="470.22" width="10.00" height="49.78"><title>Shop · 66–69 min · 8 people</title></rect>
+<rect fill="#bc4726" x="383.33" y="476.44" width="10.00" height="43.56"><title>Shop · 69–72 min · 7 people</title></rect>
+<rect fill="#386879" x="393.33" y="488.89" width="3.33" height="31.11"><title>Shop · 72–73 min · 5 people</title></rect>
+<rect fill="#386879" x="396.67" y="501.33" width="13.33" height="18.67"><title>Shop · 73–77 min · 3 people</title></rect>
+<rect fill="#386879" x="410.00" y="507.56" width="10.00" height="12.44"><title>Shop · 77–80 min · 2 people</title></rect>
+<rect fill="#386879" x="420.00" y="513.78" width="3.33" height="6.22"><title>Shop · 80–81 min · 1 people</title></rect>
+<rect fill="#386879" x="423.33" y="513.78" width="3.33" height="6.22"><title>Shop · 81–82 min · 1 people</title></rect>
+<rect fill="#386879" x="426.67" y="507.56" width="20.00" height="12.44"><title>Shop · 82–88 min · 2 people</title></rect>
+<rect fill="#386879" x="446.67" y="482.67" width="3.33" height="37.33"><title>Shop · 88–89 min · 6 people</title></rect>
+<rect fill="#386879" x="450.00" y="488.89" width="3.33" height="31.11"><title>Shop · 89–90 min · 5 people</title></rect>
+<rect fill="#386879" x="453.33" y="482.67" width="13.33" height="37.33"><title>Shop · 90–94 min · 6 people</title></rect>
+<rect fill="#386879" x="466.67" y="488.89" width="3.33" height="31.11"><title>Shop · 94–95 min · 5 people</title></rect>
+<rect fill="#386879" x="470.00" y="495.11" width="10.00" height="24.89"><title>Shop · 95–98 min · 4 people</title></rect>
+<rect fill="#386879" x="480.00" y="495.11" width="3.33" height="24.89"><title>Shop · 98–99 min · 4 people</title></rect>
+<rect fill="#386879" x="483.33" y="501.33" width="3.33" height="18.67"><title>Shop · 99–100 min · 3 people</title></rect>
+<rect fill="#386879" x="486.67" y="507.56" width="16.67" height="12.44"><title>Shop · 100–105 min · 2 people</title></rect>
+<rect fill="#386879" x="503.33" y="513.78" width="26.67" height="6.22"><title>Shop · 105–113 min · 1 people</title></rect>
+<rect fill="#386879" x="533.33" y="513.78" width="20.00" height="6.22"><title>Shop · 114–120 min · 1 people</title></rect>
+<rect fill="#386879" x="553.33" y="507.56" width="3.33" height="12.44"><title>Shop · 120–121 min · 2 people</title></rect>
+<rect fill="#386879" x="556.67" y="513.78" width="6.67" height="6.22"><title>Shop · 121–123 min · 1 people</title></rect>
+<rect fill="#386879" x="563.33" y="507.56" width="6.67" height="12.44"><title>Shop · 123–125 min · 2 people</title></rect>
+<rect fill="#386879" x="570.00" y="501.33" width="3.33" height="18.67"><title>Shop · 125–126 min · 3 people</title></rect>
+<rect fill="#386879" x="573.33" y="488.89" width="3.33" height="31.11"><title>Shop · 126–127 min · 5 people</title></rect>
+<rect fill="#386879" x="576.67" y="482.67" width="3.33" height="37.33"><title>Shop · 127–128 min · 6 people</title></rect>
+<rect fill="#bc4726" x="580.00" y="476.44" width="16.67" height="43.56"><title>Shop · 128–133 min · 7 people</title></rect>
+<rect fill="#386879" x="596.67" y="482.67" width="13.33" height="37.33"><title>Shop · 133–137 min · 6 people</title></rect>
+<rect fill="#386879" x="610.00" y="482.67" width="3.33" height="37.33"><title>Shop · 137–138 min · 6 people</title></rect>
+<rect fill="#386879" x="613.33" y="488.89" width="3.33" height="31.11"><title>Shop · 138–139 min · 5 people</title></rect>
+<rect fill="#386879" x="616.67" y="495.11" width="3.33" height="24.89"><title>Shop · 139–140 min · 4 people</title></rect>
+<rect fill="#386879" x="620.00" y="501.33" width="6.67" height="18.67"><title>Shop · 140–142 min · 3 people</title></rect>
+<rect fill="#386879" x="626.67" y="495.11" width="6.67" height="24.89"><title>Shop · 142–144 min · 4 people</title></rect>
+<rect fill="#386879" x="633.33" y="507.56" width="3.33" height="12.44"><title>Shop · 144–145 min · 2 people</title></rect>
+<rect fill="#386879" x="636.67" y="513.78" width="23.33" height="6.22"><title>Shop · 145–152 min · 1 people</title></rect>
+<rect fill="#386879" x="660.00" y="507.56" width="3.33" height="12.44"><title>Shop · 152–153 min · 2 people</title></rect>
+<rect fill="#386879" x="663.33" y="501.33" width="6.67" height="18.67"><title>Shop · 153–155 min · 3 people</title></rect>
+<rect fill="#386879" x="670.00" y="507.56" width="3.33" height="12.44"><title>Shop · 155–156 min · 2 people</title></rect>
+<rect fill="#386879" x="673.33" y="488.89" width="16.67" height="31.11"><title>Shop · 156–161 min · 5 people</title></rect>
+<rect fill="#bc4726" x="690.00" y="476.44" width="10.00" height="43.56"><title>Shop · 161–164 min · 7 people</title></rect>
+<rect fill="#bc4726" x="700.00" y="470.22" width="6.67" height="49.78"><title>Shop · 164–166 min · 8 people</title></rect>
+<rect fill="#bc4726" x="706.67" y="470.22" width="3.33" height="49.78"><title>Shop · 166–167 min · 8 people</title></rect>
+<rect fill="#bc4726" x="710.00" y="464.00" width="6.67" height="56.00"><title>Shop · 167–169 min · 9 people</title></rect>
+<rect fill="#bc4726" x="716.67" y="470.22" width="6.67" height="49.78"><title>Shop · 169–171 min · 8 people</title></rect>
+<rect fill="#bc4726" x="723.33" y="476.44" width="3.33" height="43.56"><title>Shop · 171–172 min · 7 people</title></rect>
+<rect fill="#386879" x="726.67" y="488.89" width="10.00" height="31.11"><title>Shop · 172–175 min · 5 people</title></rect>
+<rect fill="#386879" x="736.67" y="501.33" width="3.33" height="18.67"><title>Shop · 175–176 min · 3 people</title></rect>
+<rect fill="#386879" x="740.00" y="507.56" width="20.00" height="12.44"><title>Shop · 176–182 min · 2 people</title></rect>
+<rect fill="#386879" x="760.00" y="513.78" width="10.00" height="6.22"><title>Shop · 182–185 min · 1 people</title></rect>
+<text x="20" y="570" fill="#9c3414">Orange marks intervals above 6 visitors.</text></g></svg>

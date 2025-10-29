@@ -9,3 +9,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 check.py
+      - run: python3 -m unittest -v
+      - run: python3 -m gallery sample/day.csv --limit 6 --svg sample/day.svg > report.json
+      - run: git diff --exit-code sample

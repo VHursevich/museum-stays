@@ -1,9 +1,21 @@
 # Museum stays
 
-A visitor can cross several rooms on one ticket. When is a second detection a new visit?
+The lobby and sculpture gallery each spend one minute above six visitors. The shop spends twenty-two. This is a reconstruction from synthetic ticket detections, so those minutes depend on how long we assume someone stays after the last scan.
 
-[visits.sql](visits.sql) partitions detections by anonymous ticket, ignores identical readings and starts a fresh visit after **more than** 30 minutes of silence. The output columns are ticket, visit number, arrival, duration in minutes and distinct rooms. All timestamps are integer minutes from the start of the exhibition.
+![One simulated day. The shop has three periods above six visitors while the exit has no measurable dwell time.](sample/day.svg)
 
-Try changing the lobby reading at minute 42 to 43 in [sample.sql](sample.sql). The change splits a visit even though the number of people stays the same.
+~~~sh
+python3 -m gallery sample/day.csv --limit 6 --svg traffic.svg > report.json
+~~~
 
-Run `python3 check.py` for the SQLite example and regression check.
+Compare that result with --gap 10. Several long stays will disappear because a silence longer than the gap starts a new visit. The default is thirty minutes, inclusive at exactly thirty.
+
+### Reading the evidence
+
+Each input record is a ticket, integer minute from opening and room. Input order is irrelevant. The query assigns time up to the next reading to the room recorded at the beginning of that interval. Departure and arrival at the same instant count as a handoff. No time is invented after the final observation, which is why the exit stays at zero.
+
+Repeated detections at the same instant collapse. When two different rooms claim the same ticket at the same instant, the following interval is marked unknown. In this example five ambiguous instants leave 81 visitor-minutes unassigned. The JSON includes those totals, room-to-room trips, peak occupancy, time above the limit and the nonempty intervals behind the figure. It omits ticket IDs. Detailed intervals may still identify individuals in a sparse dataset.
+
+[flow.sql](gallery/flow.sql) converts interval starts and stops into signed changes and sweeps them with a running sum. The cost depends on the number of readings, even if the exhibit runs for months. A minute-by-minute implementation serves as a test oracle for 50 randomized traces.
+
+Run `python3 sample/day.py` for the fixture CSV, `python3 check.py` for the original per-ticket SQL exercise, and `python3 -m unittest` for the aggregate checks. Requires Python 3.10+ and SQLite window functions.
